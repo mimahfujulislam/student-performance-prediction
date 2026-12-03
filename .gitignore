@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit local secrets (never commit these)
+.streamlit/secrets.toml
