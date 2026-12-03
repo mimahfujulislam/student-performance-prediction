@@ -1,0 +1,12 @@
+# Streamlit settings for the whole app.
+# The [theme] section gives every page the same colour scheme.
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"              # buttons, sliders, highlights (blue)
+backgroundColor = "#FFFFFF"           # main page background
+secondaryBackgroundColor = "#F1F5F9"  # sidebar, cards, input boxes (light grey)
+textColor = "#0F172A"                 # almost-black text
+
+[server]
+maxUploadSize = 10   # largest CSV a user may upload, in MB
