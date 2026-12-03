@@ -71,5 +71,14 @@ VALID_RANGES = {
     "final_score": (0.0, 100.0),
 }
 
+# The four regression algorithms the app will compare (trained in Phase 5).
+MODEL_DESCRIPTIONS = {
+    "Linear Regression": "Fits a straight-line formula: score = a·study + b·attendance + ... Simple and easy to explain.",
+    "Decision Tree": "Asks a chain of yes/no questions (e.g. 'study_hours > 3?') to reach a prediction.",
+    "Random Forest": "Averages many different decision trees, which usually makes predictions more stable.",
+    "K-Nearest Neighbors": "Finds the K most similar students in the training data and averages their scores.",
+}
+MODEL_NAMES = list(MODEL_DESCRIPTIONS)
+
 # Safety check that runs on import: fail loudly if someone adds the target to FEATURES.
 assert TARGET not in FEATURES, "Data leakage: the target must not be an input feature!"
