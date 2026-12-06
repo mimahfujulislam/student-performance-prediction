@@ -1,4 +1,4 @@
-# 🎓 Student Performance Prediction
+# Student Performance Prediction
 
 A beginner-friendly Machine Learning web app that predicts a student's **final exam score (0–100)** from study habits and academic history, built with **Python, Streamlit and scikit-learn**.
 
