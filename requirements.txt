@@ -1,7 +1,7 @@
 streamlit>=1.50
 pandas>=2.2
 numpy>=1.26
-matplotlib>=3.8
+matplotlib>=3.8,<3.13  # seaborn's box plot uses an option removed in 3.13
 seaborn>=0.13
 scikit-learn>=1.5
 joblib>=1.4
