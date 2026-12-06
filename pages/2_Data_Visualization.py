@@ -199,4 +199,4 @@ learn(
 )
 
 st.divider()
-st.caption("Next: **Data Preprocessing** (Phase 4).")
+st.caption("Next: **Prediction**: estimate a student's final score.")

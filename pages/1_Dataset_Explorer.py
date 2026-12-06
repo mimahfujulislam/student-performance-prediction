@@ -206,4 +206,4 @@ with tab_dupes:
     )
 
 st.divider()
-st.caption("Next: **Data Visualization** (coming in Phase 3).")
+st.caption("Next: **Data Visualization**.")
