@@ -19,7 +19,7 @@ from utils.visualization import label
 
 setup_page("Prediction", "🎯")
 
-st.title("🎯 Student Score Prediction")
+st.title("Student Score Prediction")
 st.caption("Enter a student's details and get an estimated final exam score.")
 
 df = get_dataset()
