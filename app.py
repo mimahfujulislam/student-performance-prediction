@@ -19,7 +19,7 @@ df = get_dataset()
 # ---------------------------------------------------------------------------
 # 1. Introduction
 # ---------------------------------------------------------------------------
-st.title("🎓 Student Performance Prediction")
+st.title("Student Performance Prediction")
 st.markdown(
     "This app predicts a student's **final exam score (0–100)** from study habits and "
     "academic history. It also walks through the **complete Machine Learning workflow**: "
